@@ -18,33 +18,33 @@
     "lint": "eslint src --ext .ts,.tsx"
   },
   "dependencies": {
-    "@chakra-ui/react": "^3.36.1",
+    "@chakra-ui/react": "^3.38.0",
     "@docusaurus/core": "3.10.2",
     "@docusaurus/faster": "3.10.2",
     "@docusaurus/preset-classic": "3.10.2",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@mantine/core": "^9.4.2",
+    "@mantine/core": "^9.8.2",
     "@mantine/hooks": "^9.4.1",
     "@mdx-js/react": "^3.1.1",
-    "@mui/material": "^9.2.0",
-    "antd": "^6.5.2",
-    "bootstrap": "^5.3.8",
+    "@mui/material": "^9.6.0",
+    "antd": "^6.7.2",
+    "bootstrap": "^5.3.9",
     "clsx": "^2.1.1",
     "prism-react-renderer": "^2.4.1",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "super-select-react": "file:.."
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.1",
     "@docusaurus/types": "^3.10.1",
-    "eslint": "^10.6.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "eslint-plugin-simple-import-sort": "^13.0.0",
-    "prettier": "^3.9.4",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.62.1"
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "prettier": "^3.10.1",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.74.0"
   },
   "browserslist": {
     "production": [
